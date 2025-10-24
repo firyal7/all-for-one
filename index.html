@@ -1,70 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Movie Dashboard - MovieHub</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Movie Dashboard - MovieHub</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <!-- Sidebar Navigation -->
-    <aside class="sidebar">
-        <div class="logo">
-            <h1>MovieHub</h1>
+  <!-- Sidebar Navigation -->
+  <aside class="sidebar">
+    <div class="logo">
+      <h1>MovieHub</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#" class="active">Dashboard</a></li>
+        <li><a href="#">Movies</a></li>
+        <li><a href="#">Top Rated</a></li>
+        <li><a href="#">Users</a></li>
+        <li><a href="#">Settings</a></li>
+        <li><a href="#">Logout</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Header -->
+    <header class="dashboard-header">
+      <h2>Welcome, Admin!</h2>
+      <div class="stats">
+        <div class="stat">
+          <h3>Total Movies</h3>
+          <p>150</p>
         </div>
-        <nav>
-            <ul>
-                <li><a href="#">Dashboard</a></li>
-                <li><a href="#">Movies</a></li>
-                <li><a href="#">Top Rated</a></li>
-                <li><a href="#">Users</a></li>
-                <li><a href="#">Settings</a></li>
-                <li><a href="#">Logout</a></li>
-            </ul>
-        </nav>
-    </aside>
+        <div class="stat">
+          <h3>Total Ratings</h3>
+          <p>30,000</p>
+        </div>
+        <div class="stat">
+          <h3>Active Users</h3>
+          <p>1,500</p>
+        </div>
+      </div>
+    </header>
 
-    <!-- Main Content -->
-    <main class="main-content">
-        <!-- Header -->
-        <header class="dashboard-header">
-            <h2>Welcome, Admin!</h2>
-            <div class="stats">
-                <div class="stat">
-                    <h3>Total Movies</h3>
-                    <p>150</p>
-                </div>
-                <div class="stat">
-                    <h3>Total Ratings</h3>
-                    <p>30,000</p>
-                </div>
-                <div class="stat">
-                    <h3>Active Users</h3>
-                    <p>1,500</p>
-                </div>
-            </div>
-        </header>
+    <!-- Movie List Section -->
+    <section class="movie-list">
+      <h2>Recent Movies</h2>
+      <div class="movie-grid">
+        <!-- Movie Card -->
+        <div class="movie-card">
+          <img src="movie1.jpg" alt="Movie Title" />
+          <div class="movie-info">
+            <h3>Movie Title</h3>
+            <p>Release Year: 2023</p>
+            <p>Rating: 8.5/10</p>
+            <button class="btn">Edit</button>
+          </div>
+        </div>
+        <!-- Add more movie cards as needed -->
+      </div>
 
-        <!-- Movie List Section -->
-        <section class="movie-list">
-            <h2>Recent Movies</h2>
-            <div class="movie-grid">
-                <!-- Movie Card -->
-                <div class="movie-card">
-                    <img src="movie1.jpg" alt="Movie Title">
-                    <div class="movie-info">
-                        <h3>Movie Title</h3>
-                        <p>Release Year: 2023</p>
-                        <p>Rating: 8.5/10</p>
-                        <button class="btn">Edit</button>
-                    </div>
-                </div>
-                <!-- Repeat for more movie cards -->
-            </div>
-        </section>
-    </main>
+      <!-- Shortcut Menu -->
+      <section class="shortcut-menu">
+        <a href="#" class="shortcut-card">
+          <div class="icon">🎬</div>
+          <h3>Movies</h3>
+          <p>Explore all movies</p>
+        </a>
+        <a href="#" class="shortcut-card">
+          <div class="icon">⭐</div>
+          <h3>Top Rated</h3>
+          <p>See top rated films</p>
+        </a>
+        <a href="#" class="shortcut-card">
+          <div class="icon">👥</div>
+          <h3>Users</h3>
+          <p>Manage users</p>
+        </a>
+        <a href="#" class="shortcut-card">
+          <div class="icon">⚙️</div>
+          <h3>Settings</h3>
+          <p>Adjust preferences</p>
+        </a>
+        <a href="#" class="shortcut-card logout">
+          <div class="icon">🚪</div>
+          <h3>Logout</h3>
+          <p>Sign out safely</p>
+        </a>
+      </section>
+    </section>
+  </main>
 </body>
 </html>

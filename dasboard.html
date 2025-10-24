@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard - MovieHub</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Sidebar Navigation -->
+  <aside class="sidebar">
+    <div class="logo">
+      <h1>MovieHub</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="dashboard.html" class="active">Dashboard</a></li>
+        <li><a href="movies.html">Movies</a></li>
+        <li><a href="#">Top Rated</a></li>
+        <li><a href="#">Users</a></li>
+        <li><a href="#">Settings</a></li>
+        <li><a href="#">Logout</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <header class="dashboard-header">
+      <h2>Welcome, Admin!</h2>
+      <div class="stats">
+        <div class="stat">
+          <h3>Total Movies</h3>
+          <p>150</p>
+        </div>
+        <div class="stat">
+          <h3>Total Ratings</h3>
+          <p>30,000</p>
+        </div>
+        <div class="stat">
+          <h3>Active Users</h3>
+          <p>1,500</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="movie-list">
+      <h2>Recent Movies</h2>
+      <div class="movie-grid">
+        <div class="movie-card">
+          <img src="https://via.placeholder.com/220x300.png?text=Movie+1" alt="Movie Title" />
+          <div class="movie-info">
+            <h3>Movie Title 1</h3>
+            <p>Release Year: 2023</p>
+            <p>Rating: 8.5/10</p>
+            <button class="btn">Edit</button>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <img src="https://via.placeholder.com/220x300.png?text=Movie+2" alt="Movie Title" />
+          <div class="movie-info">
+            <h3>Movie Title 2</h3>
+            <p>Release Year: 2022</p>
+            <p>Rating: 7.9/10</p>
+            <button class="btn">Edit</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
+
